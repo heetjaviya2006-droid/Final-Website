@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart - ModernHome</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="styles.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="fas fa-home me-2"></i>ModernHome
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="cart.html">
+                            <i class="fas fa-shopping-cart me-1"></i>Cart (2)
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Cart Section -->
+    <section class="py-5 mt-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <nav aria-label="breadcrumb" class="mb-4">
+                        <ol class="breadcrumb">
+                            <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+                            <li class="breadcrumb-item active">Shopping Cart</li>
+                        </ol>
+                    </nav>
+                    
+                    <h1 class="mb-4">Shopping Cart</h1>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-lg-8">
+                    <!-- Cart Items -->
+                    <div class="cart-item">
+                        <div class="row align-items-center">
+                            <div class="col-md-2">
+                                <img src="https://images.pexels.com/photos/1350789/pexels-photo-1350789.jpeg?auto=compress&cs=tinysrgb&w=200" 
+                                     alt="Luxe Sectional Sofa" class="img-fluid rounded">
+                            </div>
+                            <div class="col-md-4">
+                                <h5 class="mb-1">Luxe Sectional Sofa</h5>
+                                <p class="text-muted mb-1">Color: Charcoal Gray</p>
+                                <p class="text-muted mb-0">SKU: LS-001</p>
+                            </div>
+                            <div class="col-md-2">
+                                <label class="form-label">Quantity</label>
+                                <div class="input-group">
+                                    <button class="btn btn-outline-secondary btn-sm" type="button">-</button>
+                                    <input type="number" class="form-control form-control-sm text-center quantity-input" value="1" min="1">
+                                    <button class="btn btn-outline-secondary btn-sm" type="button">+</button>
+                                </div>
+                            </div>
+                            <div class="col-md-2 text-center">
+                                <p class="price mb-0">$2,499</p>
+                            </div>
+                            <div class="col-md-2 text-end">
+                                <button class="btn btn-outline-danger btn-sm">
+                                    <i class="fas fa-trash"></i>
+                                </button>
+                                <button class="btn btn-outline-primary btn-sm ms-2">
+                                    <i class="fas fa-heart"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="cart-item">
+                        <div class="row align-items-center">
+                            <div class="col-md-2">
+                                <img src="https://images.pexels.com/photos/586767/pexels-photo-586767.jpeg?auto=compress&cs=tinysrgb&w=200" 
+                                     alt="Scandinavian Dining Chair" class="img-fluid rounded">
+                            </div>
+                            <div class="col-md-4">
+                                <h5 class="mb-1">Scandinavian Dining Chair</h5>
+                                <p class="text-muted mb-1">Color: Natural Oak</p>
+                                <p class="text-muted mb-0">SKU: DC-015</p>
+                            </div>
+                            <div class="col-md-2">
+                                <label class="form-label">Quantity</label>
+                                <div class="input-group">
+                                    <button class="btn btn-outline-secondary btn-sm" type="button">-</button>
+                                    <input type="number" class="form-control form-control-sm text-center quantity-input" value="4" min="1">
+                                    <button class="btn btn-outline-secondary btn-sm" type="button">+</button>
+                                </div>
+                            </div>
+                            <div class="col-md-2 text-center">
+                                <p class="price mb-0">$1,196</p>
+                                <small class="text-muted">$299 each</small>
+                            </div>
+                            <div class="col-md-2 text-end">
+                                <button class="btn btn-outline-danger btn-sm">
+                                    <i class="fas fa-trash"></i>
+                                </button>
+                                <button class="btn btn-outline-primary btn-sm ms-2">
+                                    <i class="fas fa-heart"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Continue Shopping -->
+                    <div class="d-flex justify-content-between align-items-center mt-4">
+                        <a href="index.html" class="btn btn-outline-primary">
+                            <i class="fas fa-arrow-left me-2"></i>Continue Shopping
+                        </a>
+                        <button class="btn btn-outline-secondary">
+                            <i class="fas fa-sync me-2"></i>Update Cart
+                        </button>
+                    </div>
+                </div>
+
+                <div class="col-lg-4">
+                    <!-- Order Summary -->
+                    <div class="card">
+                        <div class="card-header">
+                            <h5 class="mb-0">Order Summary</h5>
+                        </div>
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between mb-2">
+                                <span>Subtotal (5 items):</span>
+                                <span>$3,695</span>
+                            </div>
+                            <div class="d-flex justify-content-between mb-2">
+                                <span>Shipping:</span>
+                                <span class="text-success">Free</span>
+                            </div>
+                            <div class="d-flex justify-content-between mb-2">
+                                <span>Tax:</span>
+                                <span>$295.60</span>
+                            </div>
+                            <hr>
+                            <div class="d-flex justify-content-between mb-3">
+                                <strong>Total:</strong>
+                                <strong class="text-primary">$3,990.60</strong>
+                            </div>
+                            
+                            <!-- Promo Code -->
+                            <div class="mb-3">
+                                <label for="promoCode" class="form-label">Promo Code</label>
+                                <div class="input-group">
+                                    <input type="text" class="form-control" id="promoCode" placeholder="Enter code">
+                                    <button class="btn btn-outline-primary" type="button">Apply</button>
+                                </div>
+                            </div>
+                            
+                            <button class="btn btn-primary w-100 mb-3">
+                                <i class="fas fa-lock me-2"></i>Proceed to Checkout
+                            </button>
+                            
+                            <div class="text-center">
+                                <small class="text-muted">
+                                    <i class="fas fa-shield-alt me-1"></i>
+                                    Secure checkout with SSL encryption
+                                </small>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Payment Methods -->
+                    <div class="card mt-4">
+                        <div class="card-header">
+                            <h6 class="mb-0">We Accept</h6>
+                        </div>
+                        <div class="card-body text-center">
+                            <div class="d-flex justify-content-center gap-3 mb-3">
+                                <i class="fab fa-cc-visa fa-2x text-primary"></i>
+                                <i class="fab fa-cc-mastercard fa-2x text-warning"></i>
+                                <i class="fab fa-cc-amex fa-2x text-info"></i>
+                                <i class="fab fa-paypal fa-2x text-primary"></i>
+                            </div>
+                            <p class="small text-muted mb-0">All payments are processed securely</p>
+                        </div>
+                    </div>
+
+                    <!-- Shipping Info -->
+                    <div class="card mt-4">
+                        <div class="card-header">
+                            <h6 class="mb-0">Shipping Information</h6>
+                        </div>
+                        <div class="card-body">
+                            <div class="d-flex align-items-center mb-2">
+                                <i class="fas fa-truck text-success me-2"></i>
+                                <span class="small">Free shipping on orders over $500</span>
+                            </div>
+                            <div class="d-flex align-items-center mb-2">
+                                <i class="fas fa-calendar text-info me-2"></i>
+                                <span class="small">Estimated delivery: 5-7 business days</span>
+                            </div>
+                            <div class="d-flex align-items-center">
+                                <i class="fas fa-undo text-warning me-2"></i>
+                                <span class="small">30-day return policy</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Recently Viewed -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <h3 class="mb-4">Recently Viewed</h3>
+            <div class="row">
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="card">
+                        <img src="https://images.pexels.com/photos/1866149/pexels-photo-1866149.jpeg?auto=compress&cs=tinysrgb&w=300" 
+                             class="card-img-top" alt="Coffee Table">
+                        <div class="card-body">
+                            <h6 class="card-title">Live Edge Coffee Table</h6>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="price">$899</span>
+                                <button class="btn btn-primary btn-sm">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="card">
+                        <img src="https://images.pexels.com/photos/1957478/pexels-photo-1957478.jpeg?auto=compress&cs=tinysrgb&w=300" 
+                             class="card-img-top" alt="Accent Chair">
+                        <div class="card-body">
+                            <h6 class="card-title">Mid-Century Accent Chair</h6>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="price">$549</span>
+                                <button class="btn btn-primary btn-sm">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="card">
+                        <img src="https://images.pexels.com/photos/1329711/pexels-photo-1329711.jpeg?auto=compress&cs=tinysrgb&w=300" 
+                             class="card-img-top" alt="Bookshelf">
+                        <div class="card-body">
+                            <h6 class="card-title">Industrial Bookshelf</h6>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="price">$649</span>
+                                <button class="btn btn-primary btn-sm">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="card">
+                        <img src="https://images.pexels.com/photos/164595/pexels-photo-164595.jpeg?auto=compress&cs=tinysrgb&w=300" 
+                             class="card-img-top" alt="Bed Frame">
+                        <div class="card-body">
+                            <h6 class="card-title">Platform Bed Frame</h6>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="price">$1,299</span>
+                                <button class="btn btn-primary btn-sm">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <h5><i class="fas fa-home me-2"></i>ModernHome</h5>
+                    <p class="mb-3">Transforming spaces with premium furniture that combines style, comfort, and quality craftsmanship.</p>
+                    <div class="d-flex gap-3">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h5>Shop</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#">Sofas</a></li>
+                        <li><a href="#">Chairs</a></li>
+                        <li><a href="#">Tables</a></li>
+                        <li><a href="#">Storage</a></li>
+                        <li><a href="#">Bedroom</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h5>Company</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Press</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h5>Support</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Shipping</a></li>
+                        <li><a href="#">Returns</a></li>
+                        <li><a href="#">Warranty</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h5>Legal</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Cookie Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="my-4">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p class="mb-0">&copy; 2025 ModernHome. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <p class="mb-0">Made with <i class="fas fa-heart text-danger"></i> for beautiful homes</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Quantity controls
+        document.querySelectorAll('.input-group button').forEach(btn => {
+            btn.addEventListener('click', function() {
+                const input = this.parentElement.querySelector('input');
+                const currentVal = parseInt(input.value);
+                
+                if (this.textContent === '+') {
+                    input.value = currentVal + 1;
+                } else if (this.textContent === '-' && currentVal > 1) {
+                    input.value = currentVal - 1;
+                }
+                
+                // Update totals (simplified demo)
+                updateCartTotals();
+            });
+        });
+
+        // Remove item
+        document.querySelectorAll('.btn-outline-danger').forEach(btn => {
+            btn.addEventListener('click', function() {
+                if (confirm('Are you sure you want to remove this item?')) {
+                    this.closest('.cart-item').remove();
+                    updateCartTotals();
+                }
+            });
+        });
+
+        // Update cart totals (simplified demo)
+        function updateCartTotals() {
+            // This would calculate actual totals in a real application
+            console.log('Cart totals updated');
+        }
+
+        // Promo code application
+        document.querySelector('.input-group button').addEventListener('click', function() {
+            const promoCode = document.getElementById('promoCode').value;
+            if (promoCode) {
+                alert('Promo code applied! (Demo)');
+            }
+        });
+    </script>
+</body>
+</html>
